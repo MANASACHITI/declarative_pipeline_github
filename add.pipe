@@ -1,0 +1,15 @@
+pipeline{
+  agent any{
+  stages{
+    stage('Add'){
+      steps{
+      scripts{
+        int a=2;
+        int b=9;
+        echo "Sum is : $sum"
+        }
+      }
+    }
+  }
+}
+}
